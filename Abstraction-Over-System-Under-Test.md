@@ -1,0 +1,2 @@
+As rule of thumb always treat your system under test from the end user perspective.
+Usually this means you need to create parent application that will represents you system with all its functionalities and access channels
