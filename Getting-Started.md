@@ -3,6 +3,7 @@
 ***
 
 After cloning titan's git repository, launch visual studio and open `Titan.sln` (placed at `<titan's git root>\src\Titan\Titan.sln`)
+
 ![Titan's solution structure](https://github.com/saturn72/Titan/blob/master/wiki/images/solution_structure.JPG)
 
 ### Solution structure
