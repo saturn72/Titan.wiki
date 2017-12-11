@@ -11,3 +11,12 @@ After cloning titan's git repository, launch visual studio and open `Titan.sln` 
 - **`SystemTests`** directory contains Titan's integration tests
 - **`Titan.<context>`** projects are the code dedicated to titan
 - **`submodules`** directory contains all submodules used to execute titan's runtime
+
+### Executing your first test
+1. After building the solution, the Test Explorer would present all the tests in the solution. We use `NUnit` for all test level (unit test, integration, system test and end-to-end). 
+2. Browse to `AddFromGuiAndValidateViaRestMonitor` test (located in `CalculatorE2ETests` project in `CalculatorAddTests` class).
+3. Debug the test (stand with mouse cursor on test --> mouse's right click --> 'Debug Selected Tests')
+
+The last step would start the system under test and would execute test logic (adding 2 numbers) and validation logic
+
+Congratulations - you just executed your first test sing Titan!!! 
