@@ -19,10 +19,18 @@ After cloning titan's git repository, launch visual studio and open `Titan.sln` 
 
 The last step would start the system under test and would execute test logic (adding 2 numbers) and validation logic
 if everything worked fine you have 2 new windows on your screen:
-- ### The Calculator Rest service console
+- The Calculator Rest service console
 ![Calculator rest log](https://github.com/saturn72/Titan/blob/master/wiki/images/AddFromGuiAndValidateViaRestMonitor_restlog.JPG?raw=true)
 - The Calculator web (chrome)
 ![Calculator web interface](https://github.com/saturn72/Titan/blob/master/wiki/images/AddFromGuiAndValidateViaRestMonitor_webUI.JPG?raw=true)
 
-
 # Congratulations - you just executed your first test sing Titan!!! 
+
+### About the system under test
+The system under test is an online calculator built from the components:
+1. WebApi interface
+ - Roles: To calculate expression sent by clients
+ - Every expression is calculated and persist for future usage
+2. Simple HTML interface
+ - Roles: Graphic user interface.
+ - Totally dummy - send the expression to the calculation service and print the expression and result to screen
