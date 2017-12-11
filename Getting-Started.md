@@ -24,7 +24,7 @@ if everything worked fine you have 2 new windows on your screen:
 - The Calculator web (chrome)
 ![Calculator web interface](https://github.com/saturn72/Titan/blob/master/wiki/images/AddFromGuiAndValidateViaRestMonitor_webUI.JPG?raw=true)
 
-# Congratulations - you just executed your first test sing Titan!!! 
+# Congratulations - you just executed your first test using Titan!!! 
 
 ### About the system under test
 The system under test is an online calculator built from the components:
