@@ -3,7 +3,7 @@ QAutomation has several events (hooks) raised during its runtime. You may consum
 
 Important: Consumers have no affect on runtime. This means they cannot manipulate the runtime in any mean (see [[Extensibility_Model|Extensibility Model]] for more details).)
 
-== Common Hooks ==
+## Common Hooks
 
 {| class="wikitable"
 |-
@@ -32,7 +32,7 @@ Important: Consumers have no affect on runtime. This means they cannot manipulat
 | <code>QAutomation.Core.Apps.Events</code>
 |}
 
-== Testing Hooks ==
+## Testing Hooks
 
 {| class="wikitable"
 |-
