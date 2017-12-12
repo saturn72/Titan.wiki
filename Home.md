@@ -11,4 +11,5 @@ On any question you may have, feel free to contact us via email: info@saturn72.c
 - [[Create System Test Automation Framework]]
 
 ## Advanced Topics in Titan
+- [[Anatomy of Test Execution]]
 - [[Understanding Test Lifecycle]]
