@@ -1,10 +1,12 @@
-Test execution is divided to 4 main entities:
 
-*`TestSuiteContext</code> - a placeholder to the execution session and contains execution meta related to the session. The <code>TestSuiteContext</code> holds collection of <code>TestContext</code>s representing specific test execution. 
-*<code>TestContext</code> - a placeholder to single test execution and contains all its metadata. 
-*<code>TestContextStep</code> - place holder to test step single function (validate screen exist, click on buttons etc.) 
+Test execution is divided to 3 main entities:
 
-Each test must inherit from <code>TestBase</code>. Using <code>static</code> constructor, <code>TestBase</code> initializes test lifetime mechanism and create the above structure automatically. See [[Automation_Runtime_Hooks|Automation Runtime Hooks]] to see hooks related to test execution lifetime.
+* `TestSuiteContext` - a placeholder to the execution session and contains execution meta related to the session. The `TestSuiteContext` holds collection of `TestContext`s representing specific test execution
+* `TestContext` - a placeholder to single test execution and contains all its metadata
+* `TestContextStep` - place holder to test step single function (validate screen exist, click on buttons etc.) 
+* `TestContextStepPart` - place holder to test step part that provide mechanism to get data about the most primitve execution level (mouse click, set text etc.)
+
+Each test must inherit from `TestBase`. Using `static` constructor, `TestBase` initializes test lifetime mechanism and create the above structure automatically. See [[Automation_Runtime_Hooks|Automation Runtime Hooks]] to see hooks related to test execution lifetime.
 
 Test execution flow:
 <syntaxhighlight lang="html">
