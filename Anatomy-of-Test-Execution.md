@@ -1,7 +1,6 @@
+Test execution is divided to 4 main entities:
 
-Test execution is divided to 3 main entities:
-
-*<code>TestSuiteContext</code> - a placeholder to the execution session and contains execution meta related to the session. The <code>TestSuiteContext</code> holds collection of <code>TestContext</code>s representing specific test execution. 
+*`TestSuiteContext</code> - a placeholder to the execution session and contains execution meta related to the session. The <code>TestSuiteContext</code> holds collection of <code>TestContext</code>s representing specific test execution. 
 *<code>TestContext</code> - a placeholder to single test execution and contains all its metadata. 
 *<code>TestContextStep</code> - place holder to test step single function (validate screen exist, click on buttons etc.) 
 
