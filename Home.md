@@ -12,4 +12,4 @@ On any question you may have, feel free to contact us via email: info@saturn72.c
 
 ## Advanced Topics in Titan
 - [[Anatomy of Test Execution]]
-- [[Understanding Test Lifecycle]]
+- [[Automation Runtime Hooks]]
