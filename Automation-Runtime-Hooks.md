@@ -1,106 +1,34 @@
 
-QAutomation has several events (hooks) raised during its runtime. You may consume these events at will and act accordingly.
+Titan has several events (hooks) raised during its runtime. You may consume these events at will and act accordingly.
 
-Important: Consumers have no affect on runtime. This means they cannot manipulate the runtime in any mean (see [[Extensibility_Model|Extensibility Model]] for more details).)
+Important: Consumers have no affect on runtime. This means they cannot manipulate the runtime in any mean (see [[Extensibility Model]] for more details).)
 
 ## Common Hooks
+|Hook|Description|Namespace|
+|---|---|---|
+| `OnApplicationInitializeStartEvent`| Triggered when application starts its `Initialized` step| `QAutomation.Core.Apps.Events`|
+| `OnApplicationInitializeEndEvent`| Triggered when application finishes its `Initialized` step| `QAutomation.Core.Apps.Events`|
+| `OnApplicationStopStartEvent`| Triggered when application starts its `Stop` functionality| `QAutomation.Core.Apps.Events`|
+| `OnApplicationStopEndEvent`| Triggered when application finishes its `Stop` functionality| `QAutomation.Core.Apps.Events`|
+| `OnApplicationUnexpectedlyStoppedEvent`| Triggered when application is unexpectedly stopped (due to unhandled exception)| `QAutomation.Core.Apps.Events`|
 
-{| class="wikitable"
-|-
-! Hook
-! Description
-! Namespace
-|-
-| <code>OnApplicationInitializeStartEvent</code>
-| Triggered when application starts its <code>Initialized</code> step
-| <code>QAutomation.Core.Apps.Events</code>
-|-
-| <code>OnApplicationInitializeEndEvent</code>
-| Triggered when application finishes its <code>Initialized</code> step
-| <code>QAutomation.Core.Apps.Events</code>
-|-
-| <code>OnApplicationStopStartEvent</code>
-| Triggered when application starts its <code>Stop</code> functionality
-| <code>QAutomation.Core.Apps.Events</code>
-|-
-| <code>OnApplicationStopEndEvent</code>
-| Triggered when application finishes its <code>Stop</code> functionality
-| <code>QAutomation.Core.Apps.Events</code>
-|-
-| <code>OnApplicationUnexpectedlyStoppedEvent</code>
-| Triggered when application is unexpectedly stopped (due to unhandled exception)
-| <code>QAutomation.Core.Apps.Events</code>
-|}
 
 ## Testing Hooks
-
-{| class="wikitable"
-|-
-! Hook
-! Description
-! Namespace
-|-
-| <code>OnTestSuiteCreatedEvent</code>
-| Triggered when test suite was created
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestSuiteDisposedEvent</code>
-| Triggered when test suite is disposed
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestSuiteExecutionStartEvent</code>
-| Triggered when test suite execution is started
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestSuiteExecutionEndEvent</code>
-| Triggered when test suite execution is Finished
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextCreatedEvent</code>
-| Triggered when test context is created is Finished
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextDisposedEvent</code>
-| Triggered when test context is disposed
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextExecutionStartEvent</code>
-| Triggered when test context execution is started
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextExecutionEndedEvent</code>
-| Triggered when test context execution is finished
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepCreatedEvent</code>
-| Triggered when test context step is created
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepDisposedEvent</code>
-| Triggered when test context step is terminated
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepExecutionStartEvent</code>
-| Triggered when test context step execution was started
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepExecutionEndEvent</code>
-| Triggered when test context step execution is finished
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepPartCreatedEvent</code>
-| Triggered when test context step part is created
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepPartDisposedEvent</code>
-| Triggered when test context step part is terminated
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepPartExecutionStartEvent</code>
-| Triggered when test context step part execution was started
-| <code>QAutomation.Framework.Events</code>
-|-
-| <code>OnTestContextStepPartExecutionEndEvent</code>
-| Triggered when test context step part execution is finished
-| <code>QAutomation.Framework.Events</code>
-|}
+|Hook|Description|Namespace|
+|---|---|---|
+| `OnTestSuiteCreatedEvent`| Triggered when test suite was created| `QAutomation.Framework.Events`|
+| `OnTestSuiteDisposedEvent`| Triggered when test suite is disposed| `QAutomation.Framework.Events`|
+| `OnTestSuiteExecutionStartEvent`| Triggered when test suite execution is started| `QAutomation.Framework.Events`|
+| `OnTestSuiteExecutionEndEvent`| Triggered when test suite execution is Finished| `QAutomation.Framework.Events`|
+| `OnTestContextCreatedEvent`| Triggered when test context is created is Finished| `QAutomation.Framework.Events`|
+| `OnTestContextDisposedEvent`| Triggered when test context is disposed| `QAutomation.Framework.Events`|
+| `OnTestContextExecutionStartEvent`| Triggered when test context execution is started| `QAutomation.Framework.Events`|
+| `OnTestContextExecutionEndedEvent`| Triggered when test context execution is finished| `QAutomation.Framework.Events`|
+| `OnTestContextStepCreatedEvent`| Triggered when test context step is created| `QAutomation.Framework.Events`|
+| `OnTestContextStepDisposedEvent`| Triggered when test context step is terminated| `QAutomation.Framework.Events`|
+| `OnTestContextStepExecutionStartEvent`| Triggered when test context step execution was started| `QAutomation.Framework.Events`|
+| `OnTestContextStepExecutionEndEvent`| Triggered when test context step execution is finished| `QAutomation.Framework.Events`|
+| `OnTestContextStepPartCreatedEvent`| Triggered when test context step part is created| `QAutomation.Framework.Events`|
+| `OnTestContextStepPartDisposedEvent`| Triggered when test context step part is terminated| `QAutomation.Framework.Events`|
+| `OnTestContextStepPartExecutionStartEvent`| Triggered when test context step part execution was started| `QAutomation.Framework.Events`|
+| `OnTestContextStepPartExecutionEndEvent`| Triggered when test context step part execution is finished| `QAutomation.Framework.Events`|
